@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>EC Management AI – プライバシーポリシー / Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2933; --muted:#52606d; --bg:#ffffff; --line:#d9e2ec; --accent:#1f5fbf; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e4e7eb; --muted:#9aa5b1; --bg:#14181d; --line:#323f4b; --accent:#7fb0ff; } }
+  html { background: var(--bg); }
+  body { margin: 0 auto; max-width: 46rem; padding: 2rem 1rem 4rem; color: var(--fg); background: var(--bg);
+         font: 16px/1.75 system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu Gothic UI", Meiryo, sans-serif; }
+  h1 { font-size: 1.6rem; line-height: 1.3; margin: 0 0 .25rem; }
+  h2 { font-size: 1.25rem; margin: 3rem 0 .5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  h3 { font-size: 1.02rem; margin: 1.75rem 0 .25rem; }
+  p, li { overflow-wrap: anywhere; }
+  ul { padding-left: 1.25rem; }
+  .meta { color: var(--muted); font-size: .9rem; margin: 0 0 1rem; }
+  nav a, a { color: var(--accent); }
+  code { font-size: .9em; }
+</style>
+</head>
+<body>
+<h1>EC Management AI<br>プライバシーポリシー / Privacy Policy</h1>
+<p class="meta">制定日 / Effective date: 2026-11-25</p>
+<nav><a href="#ja">日本語</a> ・ <a href="#en">English</a></nav>
+
+<section id="ja" lang="ja">
+<h2>日本語</h2>
+<p>EC Management AI（以下「本アプリ」）は、運営者が自身の eBay での販売を管理・分析するために、運営者の PC 上で動作させている非公開のアプリケーションです。本アプリはインターネットに公開されたサービスではありません。本ポリシーは、本アプリが eBay から取得する情報の取り扱いを説明します。</p>
+
+<h3>1. 取得する情報</h3>
+<p><strong>(1) eBay アカウントの所有者の同意を得て取得する情報</strong><br>
+eBay の公式 OAuth により、読み取り専用の権限 <code>sell.fulfillment.readonly</code>（注文の参照）だけを要求します。出品・出品終了・発送・返金など、eBay 上の状態を変更する権限は要求しません。このアカウントの注文データ（eBay Fulfillment API）から、次の項目だけを保存します。</p>
+<ul>
+  <li>注文ID、注文明細ID、eBay の商品ID、SKU、商品名、数量</li>
+  <li>成約価格、購入者が負担した送料、通貨、成約日時</li>
+  <li>購入者の国コード</li>
+  <li>eBay の手数料（注文の手数料合計を明細の金額で按分した値）、注文の状態（キャンセル・返金）</li>
+</ul>
+<p>購入者の氏名、住所、メールアドレス、ユーザー名、電話番号は保存しません。API の応答にこれらが含まれる場合も、保存せずに破棄します。本アプリは eBay のパスワードを扱いません。ログインと権限の付与は、eBay の公式画面で利用者自身が行います。</p>
+<p><strong>(2) eBay の公開情報</strong><br>
+eBay の公開 API（Browse API など）で、出品中の商品の価格・状態などの公開情報を、相場の調査のために取得します。</p>
+
+<h3>2. 利用目的</h3>
+<ul>
+  <li>運営者自身の販売の分析（販売価格・件数・時期・原価・送料・手数料・利益）</li>
+  <li>仕入れの判断と、利益の見込める商品の調査</li>
+</ul>
+<p>上記以外の目的には利用しません。広告、プロファイリング、データの販売には利用しません。</p>
+
+<h3>3. 第三者への提供・外部への送信</h3>
+<ul>
+  <li>取得した eBay のデータを第三者に販売・提供・共有することはありません。</li>
+  <li>アクセス解析、広告、外部の AI サービスには、eBay のデータを送信しません。</li>
+  <li>価格の調査のため、商品名・型番などの検索語（個人情報を含まない）を、eBay・Yahoo!ショッピング・楽天市場の公式 API に送信することがあります。</li>
+  <li>法令に基づく開示が求められた場合を除きます。</li>
+</ul>
+
+<h3>4. 保存場所と安全管理</h3>
+<ul>
+  <li>データは運営者の PC 内のデータベースに保存します。バックアップも同じ PC 内に保存し、クラウドには保存しません。</li>
+  <li>認可のトークンは、公開されないローカルのフォルダーに保存し、画面・ログ・バージョン管理には含めません。</li>
+  <li>本アプリはインターネットに公開していません。注文データを扱う画面は運営者の PC からのみ利用できます。</li>
+  <li>本アプリで複数の事業者のデータを扱う場合は、事業者ごとに分離して管理します。</li>
+</ul>
+
+<h3>5. 保存期間と削除</h3>
+<ul>
+  <li>注文データは、分析に必要な期間保存し、不要になった場合または削除の依頼があった場合に削除します。</li>
+  <li>本アプリで「接続を解除」すると、保存した認可のトークンを削除します。</li>
+  <li>eBay アカウントの設定（第三者アプリの許可）から、いつでも本アプリへの許可を取り消せます。</li>
+</ul>
+
+<h3>6. 改定</h3>
+<p>本ポリシーを改定する場合は、このページに掲載し、制定日・改定日を更新します。</p>
+
+<h3>7. お問い合わせ</h3>
+<p>本ポリシーに関するお問い合わせは、eBay のメッセージ機能で本アプリの運営者（eBay の出品者）にご連絡ください。</p>
+</section>
+
+<section id="en" lang="en">
+<h2>English</h2>
+<p>EC Management AI (the "App") is a private application that its operator runs on the operator's own computer to manage and analyze the operator's own sales on eBay. The App is not a service offered on the internet. This policy explains how the App handles information obtained from eBay.</p>
+
+<h3>1. Information we collect</h3>
+<p><strong>(1) Information obtained with the eBay account owner's consent</strong><br>
+Through eBay's official OAuth, the App requests only the read-only scope <code>sell.fulfillment.readonly</code> (view orders). It does not request any permission to change anything on eBay, such as listing, ending listings, shipping or refunds. From that account's order data (eBay Fulfillment API), the App stores only the following fields:</p>
+<ul>
+  <li>Order ID, line item ID, eBay item ID, SKU, item title, quantity</li>
+  <li>Sale price, shipping paid by the buyer, currency, sale date and time</li>
+  <li>Buyer's country code</li>
+  <li>eBay fees (the order's total marketplace fee apportioned by line item amount) and order status (cancellation, refund)</li>
+</ul>
+<p>The App does not store buyers' names, addresses, email addresses, usernames or phone numbers. If an API response contains them, they are discarded without being stored. The App never handles eBay passwords. Sign-in and consent are performed by the user on eBay's official pages.</p>
+<p><strong>(2) Public eBay information</strong><br>
+The App uses eBay's public APIs (such as the Browse API) to obtain public listing information, such as prices and item condition, for market research.</p>
+
+<h3>2. How we use information</h3>
+<ul>
+  <li>Analyzing the operator's own sales (sale price, quantity, timing, cost, shipping, fees and profit)</li>
+  <li>Sourcing decisions and research into potentially profitable products</li>
+</ul>
+<p>The information is not used for any other purpose. It is not used for advertising or profiling, and it is never sold.</p>
+
+<h3>3. Sharing and external transmission</h3>
+<ul>
+  <li>eBay data obtained by the App is not sold, provided or shared with third parties.</li>
+  <li>No eBay data is sent to analytics services, advertising services or external AI services.</li>
+  <li>For price research, the App may send search terms such as product names and model numbers, which contain no personal information, to the official APIs of eBay, Yahoo! Shopping and Rakuten Ichiba.</li>
+  <li>The only exception is disclosure required by law.</li>
+</ul>
+
+<h3>4. Storage and security</h3>
+<ul>
+  <li>Data is stored in a database on the operator's computer. Backups are kept on the same computer and are not stored in the cloud.</li>
+  <li>Authorization tokens are stored in a non-public local folder and are never shown on screen, written to logs or committed to version control.</li>
+  <li>The App is not exposed to the internet. Screens that handle order data are available only from the operator's computer.</li>
+  <li>If the App handles data for more than one business, each business's data is kept separate.</li>
+</ul>
+
+<h3>5. Retention and deletion</h3>
+<ul>
+  <li>Order data is kept for as long as it is needed for analysis, and is deleted when no longer needed or upon request.</li>
+  <li>Choosing "Disconnect" in the App deletes the stored authorization tokens.</li>
+  <li>You can revoke the App's access at any time in your eBay account settings (third-party app permissions).</li>
+</ul>
+
+<h3>6. Changes</h3>
+<p>If this policy changes, the updated version will be posted on this page with a new date.</p>
+
+<h3>7. Contact</h3>
+<p>For questions about this policy, please contact the App's operator (the eBay seller) through eBay's messaging system.</p>
+</section>
+</body>
+</html>
