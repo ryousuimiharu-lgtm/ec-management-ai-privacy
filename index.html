@@ -23,7 +23,7 @@
 </head>
 <body>
 <h1>EC Management AI<br>プライバシーポリシー / Privacy Policy</h1>
-<p class="meta">制定日 / Effective date: 2026-11-25</p>
+<p class="meta">制定日 / Effective date: 2026-11-25　改定日 / Last updated: 2026-11-26</p>
 <nav><a href="#ja">日本語</a> ・ <a href="#en">English</a></nav>
 
 <section id="ja" lang="ja">
@@ -55,13 +55,16 @@ eBay の公開 API（Browse API など）で、出品中の商品の価格・状
   <li>取得した eBay のデータを第三者に販売・提供・共有することはありません。</li>
   <li>アクセス解析、広告、外部の AI サービスには、eBay のデータを送信しません。</li>
   <li>価格の調査のため、商品名・型番などの検索語（個人情報を含まない）を、eBay・Yahoo!ショッピング・楽天市場の公式 API に送信することがあります。</li>
+  <li>データの保管のため、運営者の PC のフォルダーを Microsoft の OneDrive に同期しています（下記「4. 保存場所と安全管理」）。Microsoft はクラウドの保管サービスの提供者であり、運営者がデータを Microsoft に提供・共有するものではありません。</li>
   <li>法令に基づく開示が求められた場合を除きます。</li>
 </ul>
 
 <h3>4. 保存場所と安全管理</h3>
 <ul>
-  <li>データは運営者の PC 内のデータベースに保存します。バックアップも同じ PC 内に保存し、クラウドには保存しません。</li>
-  <li>認可のトークンは、公開されないローカルのフォルダーに保存し、画面・ログ・バージョン管理には含めません。</li>
+  <li>データ（データベース、そのバックアップ、動作ログ）は運営者の PC に保存します。</li>
+  <li>本アプリを置いているフォルダーは、運営者の Microsoft アカウントの OneDrive（Microsoft のクラウドの保管サービス）に同期しています。そのため、上記のデータの複製が OneDrive にも保管されます。OneDrive のデータへのアクセスは運営者の Microsoft アカウントに限り、第三者とは共有しません。</li>
+  <li>認可のトークンは、Windows のデータ保護機能（DPAPI）で暗号化してから保存します。OneDrive に同期された複製は、運営者の PC と Windows のユーザー以外では復号できません。トークンは画面・ログ・バージョン管理には含めません。</li>
+  <li>注文データ、データベース、バックアップ、動作ログは、本アプリでは暗号化せずに保存・同期しています。前述のとおり、購入者の氏名・住所・メールアドレスなどは保存しません。</li>
   <li>本アプリはインターネットに公開していません。注文データを扱う画面は運営者の PC からのみ利用できます。</li>
   <li>本アプリで複数の事業者のデータを扱う場合は、事業者ごとに分離して管理します。</li>
 </ul>
@@ -69,12 +72,13 @@ eBay の公開 API（Browse API など）で、出品中の商品の価格・状
 <h3>5. 保存期間と削除</h3>
 <ul>
   <li>注文データは、分析に必要な期間保存し、不要になった場合または削除の依頼があった場合に削除します。</li>
+  <li>PC から削除したデータは、OneDrive からも削除されます。ただし、OneDrive のごみ箱やバージョン履歴に一定期間残る場合があります。</li>
   <li>本アプリで「接続を解除」すると、保存した認可のトークンを削除します。</li>
   <li>eBay アカウントの設定（第三者アプリの許可）から、いつでも本アプリへの許可を取り消せます。</li>
 </ul>
 
 <h3>6. 改定</h3>
-<p>本ポリシーを改定する場合は、このページに掲載し、制定日・改定日を更新します。</p>
+<p>本ポリシーを改定する場合は、このページに掲載し、改定日を更新します。</p>
 
 <h3>7. お問い合わせ</h3>
 <p>本ポリシーに関するお問い合わせは、eBay のメッセージ機能で本アプリの運営者（eBay の出品者）にご連絡ください。</p>
@@ -109,13 +113,16 @@ The App uses eBay's public APIs (such as the Browse API) to obtain public listin
   <li>eBay data obtained by the App is not sold, provided or shared with third parties.</li>
   <li>No eBay data is sent to analytics services, advertising services or external AI services.</li>
   <li>For price research, the App may send search terms such as product names and model numbers, which contain no personal information, to the official APIs of eBay, Yahoo! Shopping and Rakuten Ichiba.</li>
+  <li>For storage, the folder on the operator's computer is synced to Microsoft OneDrive (see "4. Storage and security"). Microsoft acts as the provider of the cloud storage service; the operator does not provide or share the data with Microsoft for any other purpose.</li>
   <li>The only exception is disclosure required by law.</li>
 </ul>
 
 <h3>4. Storage and security</h3>
 <ul>
-  <li>Data is stored in a database on the operator's computer. Backups are kept on the same computer and are not stored in the cloud.</li>
-  <li>Authorization tokens are stored in a non-public local folder and are never shown on screen, written to logs or committed to version control.</li>
+  <li>Data (the database, its backups and operation logs) is stored on the operator's computer.</li>
+  <li>The folder containing the App is synced to OneDrive (Microsoft's cloud storage service) under the operator's Microsoft account, so copies of the data above are also kept in OneDrive. Access to the OneDrive data is limited to the operator's Microsoft account, and it is not shared with third parties.</li>
+  <li>Authorization tokens are encrypted with Windows Data Protection (DPAPI) before they are saved. The copies synced to OneDrive cannot be decrypted except on the operator's computer by the operator's Windows user. Tokens are never shown on screen, written to logs or committed to version control.</li>
+  <li>Order data, the database, backups and operation logs are stored and synced without encryption by the App. As described above, buyers' names, addresses, email addresses and similar details are not stored.</li>
   <li>The App is not exposed to the internet. Screens that handle order data are available only from the operator's computer.</li>
   <li>If the App handles data for more than one business, each business's data is kept separate.</li>
 </ul>
@@ -123,6 +130,7 @@ The App uses eBay's public APIs (such as the Browse API) to obtain public listin
 <h3>5. Retention and deletion</h3>
 <ul>
   <li>Order data is kept for as long as it is needed for analysis, and is deleted when no longer needed or upon request.</li>
+  <li>Data deleted from the computer is also deleted from OneDrive, although it may remain in the OneDrive recycle bin or version history for a period of time.</li>
   <li>Choosing "Disconnect" in the App deletes the stored authorization tokens.</li>
   <li>You can revoke the App's access at any time in your eBay account settings (third-party app permissions).</li>
 </ul>
